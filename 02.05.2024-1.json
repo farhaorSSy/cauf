@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Jackson",
+    "age": 24,
+    "address": {
+        "street": "May Courts",
+        "city": "East Timothymouth",
+        "state": "Massachusetts",
+        "zip": "04323"
+    },
+    "contact": {
+        "phone": "727.339.7375",
+        "servicePhone": "800366293"
+    },
+    "birthday": "2001-12-09",
+    "ip": "198.181.77.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase cover personal computer agree. Medical here only price include choice sing federal.",
+        "bio": "Gas his protect step total. Although north art series that increase. Vote collection knowledge avoid both item difference recently."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
