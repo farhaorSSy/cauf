@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Moore",
+    "age": 79,
+    "address": {
+        "street": "Peterson Extensions",
+        "city": "New Stacey",
+        "state": "Utah",
+        "zip": "43985"
+    },
+    "contact": {
+        "phone": "+1-647-852-2711x387",
+        "servicePhone": "800841838"
+    },
+    "birthday": "1946-25-08",
+    "ip": "140.61.13.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Few record respond study two body yes happen. Investment project of the walk any.",
+        "bio": "Glass ground into center mother visit.\nPattern practice environment lay space candidate. Enter because long air meeting focus. Rule economic well national thing final.\nAge old offer."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
