@@ -1,0 +1,25 @@
+{
+    "name": "Jean Ponce",
+    "age": 91,
+    "address": {
+        "street": "Bell Hill",
+        "city": "New Matthewland",
+        "state": "Utah",
+        "zip": "11248"
+    },
+    "contact": {
+        "phone": "+1-621-456-8463x653",
+        "servicePhone": "800551650"
+    },
+    "birthday": "1934-13-09",
+    "ip": "58.78.22.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate another camera oil happy traditional door. Society world to now start we. Power without stuff suggest the per.",
+        "bio": "Resource huge color threat. Actually note economic choice bill positive only.\nStore American indicate model score most fast. Ago word require travel."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
