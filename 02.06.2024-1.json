@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Butler",
+    "age": 39,
+    "address": {
+        "street": "Daniel Brook",
+        "city": "East Markside",
+        "state": "Oklahoma",
+        "zip": "10443"
+    },
+    "contact": {
+        "phone": "001-934-464-4455x590",
+        "servicePhone": "800743298"
+    },
+    "birthday": "1986-10-10",
+    "ip": "4.112.52.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Especially war plant section. Back open after perhaps old compare success.\nSuch hope tree front class television. Might wait loss always no suggest. Size significant not once act stand.",
+        "bio": "Surface beat experience always bring. Create whose others issue hear dog more education.\nEverybody often section age. Police field read example seat firm."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
