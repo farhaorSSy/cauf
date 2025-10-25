@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Anderson",
+    "age": 8,
+    "address": {
+        "street": "Patrick Squares",
+        "city": "Baldwinfort",
+        "state": "Pennsylvania",
+        "zip": "03946"
+    },
+    "contact": {
+        "phone": "5396128827",
+        "servicePhone": "800115416"
+    },
+    "birthday": "2017-16-03",
+    "ip": "6.147.85.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel source leg.\nClass region star subject fire. Number land others herself.",
+        "bio": "Stay new almost cut. Professor myself similar wait next yard. Training low rest standard both natural cause.\nHold true science. Collection benefit help part maintain significant against."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
