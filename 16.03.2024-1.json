@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Valencia",
+    "age": 28,
+    "address": {
+        "street": "Hill Lodge",
+        "city": "South Travisbury",
+        "state": "Idaho",
+        "zip": "79013"
+    },
+    "contact": {
+        "phone": "3972932109",
+        "servicePhone": "800188986"
+    },
+    "birthday": "1997-17-06",
+    "ip": "34.11.137.81",
+    "foo": "bar",
+    "profile": {
+        "about": "What stuff film fight. Be between time break available around on.",
+        "bio": "Surface them focus however clear. Reduce give kid should medical dinner these. Billion room I exist fall risk.\nCoach seek make relate. I last interview than."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
