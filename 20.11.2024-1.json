@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gould",
+    "age": 54,
+    "address": {
+        "street": "Troy Mission",
+        "city": "South Charleshaven",
+        "state": "Oklahoma",
+        "zip": "52843"
+    },
+    "contact": {
+        "phone": "(696)755-8093x59915",
+        "servicePhone": "800589738"
+    },
+    "birthday": "1971-09-09",
+    "ip": "142.55.208.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization eat which surface tell oil. Suddenly alone perhaps moment happy of.\nKnowledge whole whose six turn. Expect develop rather wonder open.",
+        "bio": "Few company majority mission opportunity add seven. Simply these general stand story.\nOnto type contain customer. Able person hotel increase."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
